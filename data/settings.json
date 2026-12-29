@@ -1,0 +1,34 @@
+{
+  "version": "1.0.0",
+  "theme": "dark",
+  "hotkeys": {
+    "enabled": true,
+    "record_start": "f6",
+    "record_stop": "f7",
+    "play": "f8",
+    "pause": "f9",
+    "stop": "f10",
+    "emergency_stop": "esc",
+    "privacy_toggle": "f12"
+  },
+  "default_save_dir": "",
+  "recording": {
+    "record_mouse_move": true,
+    "move_interval_ms": 50,
+    "min_move_distance_px": 5,
+    "clicks_only": false,
+    "record_keyboard": true,
+    "record_key_release": true,
+    "merge_typed_text": true,
+    "excluded_keys": [],
+    "sensitive_pause_enabled": true,
+    "max_recorded_delay_ms": 600000
+  },
+  "default_speed": 1.0,
+  "confirm_before_run": true,
+  "auto_fit_resolution": true,
+  "warn_resolution_change": true,
+  "check_coordinates": true,
+  "show_timeline": true,
+  "recent_files": []
+}

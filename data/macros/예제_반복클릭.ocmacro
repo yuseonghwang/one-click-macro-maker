@@ -1,0 +1,32 @@
+{
+  "format": "ocmacro",
+  "schema_version": 1,
+  "file_version": "1.0.0",
+  "name": "반복 클릭",
+  "description": "화면 가운데를 1초 간격으로 10번 클릭합니다. 클릭할 위치는 목록에서 좌표를 바꿔 주세요.",
+  "created_at": "2026-12-29T14:26:04",
+  "modified_at": "2026-12-29T14:26:04",
+  "screen_width": 1920,
+  "screen_height": 1080,
+  "action_count": 1,
+  "actions": [
+    {
+      "id": "2354b0a9e6",
+      "type": "click",
+      "time_ms": 0,
+      "delay_ms": 0,
+      "x": 960,
+      "y": 540,
+      "button": "left"
+    }
+  ],
+  "playback": {
+    "repeat_mode": "count",
+    "repeat_count": 10,
+    "repeat_interval_ms": 1000,
+    "speed": 1.0,
+    "start_index": 0,
+    "duration_ms": 0
+  },
+  "recording_options": {}
+}

@@ -1,0 +1,60 @@
+{
+  "format": "ocmacro",
+  "schema_version": 1,
+  "file_version": "1.0.0",
+  "name": "정해진 순서 입력 (Tab 이동)",
+  "description": "첫 칸을 클릭한 뒤 이름을 입력하고 Tab으로 이동해 다음 칸을 채운 뒤 Enter를 누릅니다.",
+  "created_at": "2026-12-29T14:26:04",
+  "modified_at": "2026-12-29T14:26:04",
+  "screen_width": 1920,
+  "screen_height": 1080,
+  "action_count": 5,
+  "actions": [
+    {
+      "id": "7b6581d8e7",
+      "type": "click",
+      "time_ms": 0,
+      "delay_ms": 0,
+      "x": 960,
+      "y": 270,
+      "button": "left"
+    },
+    {
+      "id": "ce0766094a",
+      "type": "key_type",
+      "time_ms": 0,
+      "delay_ms": 200,
+      "text": "홍길동"
+    },
+    {
+      "id": "1327b42d9c",
+      "type": "key_press",
+      "time_ms": 0,
+      "delay_ms": 200,
+      "key": "tab"
+    },
+    {
+      "id": "da549ce4f3",
+      "type": "key_type",
+      "time_ms": 0,
+      "delay_ms": 200,
+      "text": "영업팀"
+    },
+    {
+      "id": "7882db04fb",
+      "type": "key_press",
+      "time_ms": 0,
+      "delay_ms": 200,
+      "key": "enter"
+    }
+  ],
+  "playback": {
+    "repeat_mode": "once",
+    "repeat_count": 1,
+    "repeat_interval_ms": 0,
+    "speed": 1.0,
+    "start_index": 0,
+    "duration_ms": 0
+  },
+  "recording_options": {}
+}
